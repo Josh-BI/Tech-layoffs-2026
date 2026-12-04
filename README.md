@@ -32,4 +32,4 @@ An exploratory analysis of 818 layoff events in 2026, focused on the tech indust
 Python, pandas (cleaning, `groupby`, `merge`), matplotlib.
  
 ## Data
-layoffhedge.com, free to use with attribution (see the header lines of the CSV files). Downloaded [2nd December, 2026].
+layoffhedge.com, free to use with attribution; check the header lines of the CSV files. Downloaded on 2nd December, 2026.
